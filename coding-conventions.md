@@ -15,7 +15,7 @@ structure:
 * in-class initialization for members
 
 ## example:
-```cpp=
+```C++
 // ClassName.hpp
 
 // -- own includes
