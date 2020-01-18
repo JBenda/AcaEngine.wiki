@@ -1,6 +1,19 @@
 AcaEngine notes
 
-**dependencies**
+## requirements
+* decent programming skills
+   * preferably c++
+* some linear algebra knowledge
+   * matrices, vectors 
+   * e.g. "Mathematik für Informatiker 2"  
+* system with OpenGl 4.5 compatible GPU
+  * \>= Nvidia GTX 400
+  * \>= AMD Radeon HD 5000
+  * \>= Intel® Iris® Plus Graphics 540 < 1000
+  * \>= Intel® HD Graphics 500 < 1000
+  * \>= Intel® UHD Graphics 620 < 1000
+
+## dependencies
 * meshes obj with custom loader
 * textures ppm with custom loader
 * scene as json use [library](https://github.com/nlohmann/json)
@@ -8,66 +21,100 @@ AcaEngine notes
 * glew for opengl extensions
 * glm for math
 * [opengl lib](https://github.com/Thanduriel/wimp_s/tree/master/src/graphic/core)
-
 * `C++17` + (`C++20` Concepts)
 * docker
 
-**topics**
-* motivation / scope
-    * everything :smiling_imp: 
-* hello world with opengl (cube with transform) 
-    * project setup 
-    * linear algebra
-    * shader pipeline
-    * OpenGL Shader (uniform, input layout)
-    * Vertex/Index-Buffer
-    * phong shading
-    * (2-3 weeks)
-* input
-    * absraction key to action
-    * introduction GUI elements, usage
-    * (1 week)
-* gameloop / object management
-    * array of objects / object of arrays
-    * entity / component system
-    * [gameloop](https://gafferongames.com/post/fix_your_timestep/)
-* physics
-    * bewegung / rotation (quaternion), angular velocity
-    * collision detection (convex hull)
-    * resolve collisions
-* shading
-    * shadow (mapping)
-    * water
-* scene management
-    * raycasts
-    * culling
-    * octrees
-* post processing
-    * ambient occlusion
-    * glowing
-* dynamic objects
-    * NPC/AI/behavior trees
-    * Path finding
-* outlook / review 
-    * raytracing 
-    * batching
-    * release :name_badge: 
-    * procedural generation
+## topics
+### motivation / scope
+* Knowledge of the functional range and basic efficient implementation strategies
+* experience in modern c++ and software engineering
+* effective use of modern hardware (gpu,cpu)
+* basis for exotic or lean games
+* NOT a good basis if you just want to make games
+  * will not cover all necessary components
+  * many good and complete engines available (unity, unreal, ...)
+### hello world with opengl
+*2-3 weeks*
+#### lecture  
+* project setup: CMake, git, C++ build tools
+  * for windows(msvc), linux(docker, editor of choice) 
+* linear algebra refresh 
+* shader pipeline
+* OpenGL Shader (uniform, input layout)
+* Vertex/Index-Buffer
+* phong shading
+#### task
+* create simple Mesh class with transform
+  * interface and obj loader is given 
+
+### input
+*1 week*
+#### lecture
+* logger usage
+* glfw input handling
+* usage json lib to load config
+* abstraction key to action
+* introduction HUD with label(font rendering)
+#### task
+* add clickable Button class to change the color of the cube
+  * mouse over, mouse down states
+  * function per call back
+* load keybinding from config to pause rotation of cube
+
+### gameloop / object management
+*2 weeks*
+#### lecture
+* array of objects / object of arrays (cache usage)
+* entity component system
+* [gameloop](https://gafferongames.com/post/fix_your_timestep/)
+* lifetime management
+* safe handles to entities (shared_ptr)
+#### task
+* integrate Mesh into component
+* spawn/destroy multiple etities in scene
+
+### physics
+*2 weeks*
+#### lecture
+* bewegung / rotation (quaternion), angular velocity
+* brute force collision detection (convex hull)
+* inertia tensors, resolve collisions
+#### task
+* implement (angular) velocity, collision resolution
+
+### shading
+* shadow (mapping)
+* water
+### scene management
+* raycasts
+* culling
+* octrees
+### post processing
+* ambient occlusion
+* glowing
+### dynamic objects
+* NPC/AI/behavior trees
+* Path finding
+### outlook / review 
+* raytracing 
+* batching
+* release :name_badge: 
+* procedural generation
 
 
 
-* features
-    * level of detail
-    * preprocessing of assets
-    * fluid & gas simulation
-        * ai support
-    * volume particle system
-    * solid bodys (breakable)
+### features
+* level of detail
+* preprocessing of assets
+* fluid & gas simulation
+    * ai support
+* volume particle system
+* solid bodys (breakable)
     
     
 
 
-**preparation**
+## preparation
 * initial project with
     * libs as submodules
     * CMakeLists.txt
