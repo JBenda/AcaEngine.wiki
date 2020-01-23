@@ -6,6 +6,7 @@ naming:
 * file endings: ".cpp" and ".hpp"
 
 structure:
+* use a decent amount of spaces
 * braces for scopes generally in a new line
 * use sensible namespaces, usually corresponding to the file structure
 * function definitions in source files, one liners (get,set,...) can be inline
