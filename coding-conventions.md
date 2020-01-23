@@ -28,32 +28,32 @@ structure:
 #include <vector>
 
 template<typename U, typename T>
-concept ForwardingType = std::is_same_v<T,std::remove_cvref_t<U>>;
+concept ForwardingType = std::is_same_v<T, std::remove_cvref_t<U>>;
 
 template<typename T>
 class ClassName 
 {
 public:
-    ClassName()                            = default;
-    ClassName(const ClassName&)            = delete;
-    ClassName& operator=(const ClassName&) = delete;
-    ClassName(ClassName&&)                 = default;
-    ClassName& operator=(ClassName&&)      = default;
+    ClassName()                              = default;
+    ClassName( const ClassName& )            = delete;
+    ClassName& operator=( const ClassName& ) = delete;
+    ClassName( ClassName&& )                 = default;
+    ClassName& operator=( ClassName&& )      = default;
     
-    //ClassName(const T& _value);
+    //ClassName( const T& _value );
     
     template<ForwardingType<T> U>
-    ClassName(U&& _value);
+    ClassName( U&& _value );
     
     /*
      * @brief description.
      * @param argument argument descritpion.
      */
-    void PublicFunction(const T& _argument );
+    void PublicFunction( const T& _argument );
     
     void LongSignatureFunction(
         const std::shared_ptr<std::vector<MyClass>>& _arg1,
-        const std::shared_ptr<OtherClass>& _arg2);
+        const std::shared_ptr<OtherClass>& _arg2 );
     
     /*
      * @brief description.
@@ -74,12 +74,12 @@ private:
 
 template<typename T>
 template<ForwardingType<T> U>
-ClassName<T>::ClassName(U&& _value)
- : m_field{std::forward<U>(_value)} 
+ClassName<T>::ClassName( U&& _value )
+ : m_field{ std::forward<U>( _value ) } 
 {}
 
 template<typename T>
-void ClassName<T>::PublicFunction(const T& _argument) 
+void ClassName<T>::PublicFunction( const T& _argument ) 
 {
   …
 }
