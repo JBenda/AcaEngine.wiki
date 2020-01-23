@@ -1,18 +1,4 @@
 ## hello world with opengl
-[template](https://www.overleaf.com/5856215886jmjmzsdsjvsn)
-*2-3 weeks*
-### lecture  
-* project setup: CMake, git, C++ build tools
-  * for windows(msvc), linux(docker, editor of choice) 
-* linear algebra refresh 
-* shader pipeline
-* OpenGL Shader (uniform, input layout)
-* Vertex/Index-Buffer
-* phong shading
-### task
-* create simple Mesh class with transform
-  * interface and obj loader is given 
-
 ### notes
 * git, cmake support only for commandline
 
