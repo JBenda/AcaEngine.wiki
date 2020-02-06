@@ -62,10 +62,8 @@ public:
         const std::shared_ptr<std::vector<MyClass>>& _arg1,
         const std::shared_ptr<OtherClass>& _arg2 );
 
-    [[nodiscard]]
     const T& GetField() const { return m_field; }
 
-    [[nodiscard]]
     int GetNumber() const { return m_number; }
     
 private:
