@@ -26,6 +26,7 @@ AcaEngine notes
 
 ## topics
 ### motivation / scope
+*0.5 weeks*
 * Knowledge of the functional range and basic efficient implementation strategies
 * experience in modern c++ and software engineering
 * effective use of modern hardware (gpu,cpu)
@@ -33,8 +34,9 @@ AcaEngine notes
 * NOT a good basis if you just want to make games
   * will not cover all necessary components
   * many good and complete engines available (unity, unreal, ...)
+* overview of required components: rendering, physics, sound, assets, ... 
 ### hello world with opengl
-*2-3 weeks*
+*2.5 weeks*
 #### lecture  
 * project setup: CMake, git, C++ build tools
   * for windows(msvc), linux(docker, editor of choice) 
@@ -62,11 +64,12 @@ AcaEngine notes
 * load keybinding from config to pause rotation of cube
 
 ### gameloop / object management
-*2 weeks*
+*4 weeks*
 #### lecture
+* [gameloop](https://gafferongames.com/post/fix_your_timestep/)
+* handling gamestates
 * array of objects / object of arrays (cache usage)
 * entity component system
-* [gameloop](https://gafferongames.com/post/fix_your_timestep/)
 * lifetime management
 * safe handles to entities (shared_ptr)
 #### task
@@ -74,27 +77,32 @@ AcaEngine notes
 * spawn/destroy multiple etities in scene
 
 ### physics
-*2 weeks*
+*1 weeks*
 #### lecture
 * bewegung / rotation (quaternion), angular velocity
-* brute force collision detection (convex hull)
-* inertia tensors, resolve collisions
+* brute force collision detection (convex hull(Axis aligned bounding box))
+* ~~inertia tensors, resolve collisions~~
 #### task
 * implement (angular) velocity, collision resolution
 
 ### shading
+*1 week*
 * shadow (mapping)
-* water
+* ~~water~~
 ### scene management
+*2 week*
 * raycasts
-* culling
+  * implementated
 * octrees
-### post processing
+  * implementation with insert/delete is given
+  * use Functor to access member
+* culling
+### post processing ?
 * ambient occlusion
 * glowing
-### dynamic objects
-* NPC/AI/behavior trees
-* Path finding
+### ~~dynamic objects~~
+* ~~NPC/AI/behavior trees~~
+* ~~Path finding~~
 ### outlook / review 
 * raytracing 
 * batching
