@@ -29,13 +29,13 @@ AcaEngine notes
 *0.5 weeks*
 * Knowledge of the functional range and basic efficient implementation strategies
 * experience in modern c++ and software engineering
-* effective use of modern hardware (gpu,cpu)
+* effective use of modern hardware (GPU,CPU)
 * basis for exotic or lean games
 * NOT a good basis if you just want to make games
   * will not cover all necessary components
   * many good and complete engines available (unity, unreal, ...)
 * overview of required components: rendering, physics, sound, assets, ... 
-### hello world with opengl
+### hello world with OpenGL
 *2.5 weeks*
 #### lecture  
 * project setup: CMake, git, C++ build tools
@@ -59,9 +59,9 @@ AcaEngine notes
 * introduction HUD with label(font rendering)
 #### task
 * add clickable Button class to change the color of the cube
-  * mouse over, mouse down states
+  * mouseover, mouse down states
   * function per call back
-* load keybinding from config to pause rotation of cube
+* load keybinding from config to pause rotation of the cube
 
 ### gameloop / object management
 *4 weeks*
@@ -92,7 +92,7 @@ AcaEngine notes
 ### scene management
 *2 week*
 * raycasts
-  * implementated
+  * implemented
 * octrees
   * implementation with insert/delete is given
   * use Functor to access member
@@ -112,12 +112,12 @@ AcaEngine notes
 
 
 ### features
-* level of detail
+* Level of detail
 * preprocessing of assets
 * fluid & gas simulation
     * ai support
 * volume particle system
-* solid bodys (breakable)
+* solid body (breakable)
     
     
 
