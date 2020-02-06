@@ -18,6 +18,7 @@ structure:
 ## example:
 ```C++
 // ClassName.hpp
+#pragma once
 
 // -- own includes
 #include "MyClass.hpp"
@@ -51,19 +52,20 @@ public:
      * @param argument argument descritpion.
      */
     void PublicFunction( const T& _argument );
-    
+
+    /*
+     * @brief function with an very long signature.
+     * @param _arg1 pointer to vector of class 
+     * @param _arg2 description missing
+     */
     void LongSignatureFunction(
         const std::shared_ptr<std::vector<MyClass>>& _arg1,
         const std::shared_ptr<OtherClass>& _arg2 );
-    
-    /*
-     * @brief description.
-     */
+
+    [[nodiscard]]
     const T& GetField() const { return m_field; }
-    
-    /*
-     * @brief description.
-     */
+
+    [[nodiscard]]
     int GetNumber() const { return m_number; }
     
 private:
