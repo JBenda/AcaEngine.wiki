@@ -42,7 +42,7 @@
     * texture coordinates
 1. Reference slide
     * OpenGl tutorial
-    * OpenGl documantation
+    * OpenGl documentatino
     * GLEW docu
 #### task 1
 * create simple Mesh class with transform
