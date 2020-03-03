@@ -79,7 +79,7 @@ AcaEngine notes
 ### physics
 *1 weeks*
 #### lecture
-* bewegung / rotation (quaternion), angular velocity
+* movement, rotation (quaternions), angular velocity
 * brute force collision detection (convex hull(Axis aligned bounding box))
 * ~~inertia tensors, resolve collisions~~
 #### task
