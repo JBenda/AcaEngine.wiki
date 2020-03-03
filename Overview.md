@@ -92,26 +92,23 @@ AcaEngine notes
 ### scene management
 *2 week*
 * raycasts
-  * implemented
+  * already implemented?
 * octrees
   * implementation with insert/delete is given
   * use Functor to access member
 * culling
+* accelerate collision detection
 ### post processing ?
 * ambient occlusion
 * glowing
 ### ~~dynamic objects~~
 * ~~NPC/AI/behavior trees~~
 * ~~Path finding~~
-### outlook / review 
+### outlook / possible custom tasks
 * raytracing 
 * batching
 * release :name_badge: 
 * procedural generation
-
-
-
-### features
 * Level of detail
 * preprocessing of assets
 * fluid & gas simulation
