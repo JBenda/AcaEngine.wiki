@@ -1,6 +1,7 @@
 naming:
-* functions and types in CamelCase (capital letter)
-* variables in camelCase
+* types in camelCase (capital letter)
+* functions, variables in camelCase
+* namespaces lower case
 * protected or private member variables have prefix m_
 * (function parameters start with _)
 * file endings: ".cpp" and ".hpp"
