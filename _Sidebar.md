@@ -1,3 +1,3 @@
 * [Overview](https://github.com/JBenda/AcaEngine/wiki/Overview)
-   * [setup/ intro OpenGL](https://github.com/JBenda/AcaEngine/wiki/hello-world)
+   * [project setup and OpenGL](project-setup-and-OpenGL)
 * [Coding Conventions](https://github.com/JBenda/AcaEngine/wiki/coding-conventions)
