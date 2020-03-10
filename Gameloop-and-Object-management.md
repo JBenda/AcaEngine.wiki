@@ -4,14 +4,14 @@
 #### lecture 1
 1. Gameloop
 * frame times
- * smoothness feeling
+ * responsive / smoothness feeling
  * tearing
  * fixed vs variable
 * decoupling of physics / rendering ?
 2. Gamestates
 * combination of camera, inputs, scene logic
 * menus, ingame, ...
-#### task 0
+#### task 1
 * build main loop with state handling and frame time control
 
 #### lecture 2
@@ -25,8 +25,17 @@
  * erase–remove idiom
  * slot maps
  * variadic templates
+#### task 2
+* build (efficient) ETS
+  * API is given
+* integrate Mesh as MeshComponent
 
 #### lecture 4
 1. Lifetime management
  * mark destroyed, cleanup, register steps
  * safe references via shared pointers
+
+#### task 3
+* implement lifetime management
+* create LifetimeComponent which destroys its Actor after a certain time
+* build Scene where objects are spawned and die
