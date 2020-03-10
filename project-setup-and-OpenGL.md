@@ -4,7 +4,9 @@
 
 ### slides
 #### lecture 1
-1. motavation
+1. motivation
+    * what is a game engine
+    * parts which will be explored
 1. git fork workflow
     * fork
     * changes
@@ -23,8 +25,8 @@
 #### lecture 2
 1. linear algebra
     * vectors, matrices
-    * homogenous coordinates
-    * transformations
+    * homogeneous coordinates
+    * affine transformations
 1. shader pipeline
     * coordinate systems, vertex shader
     * rasterization, fragment shader
@@ -33,7 +35,7 @@
     * layout
     * vertexbuffer
 1. first triangle
-    * Effects: shaders, blendstate, drawing
+    * Effects: shaders, blendstate?, drawing
     * phong shading
 1. Obj loading
     * load cube and render
@@ -42,7 +44,7 @@
     * texture coordinates
 1. Reference slide
     * OpenGl tutorial
-    * OpenGl documentatino
+    * OpenGl documentation
     * GLEW docu
 #### task 1
 * create simple Mesh class with transform
