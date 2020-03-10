@@ -65,7 +65,6 @@ AcaEngine notes
 #### lecture
 * [gameloop](https://gafferongames.com/post/fix_your_timestep/)
 * handling gamestates
-* array of objects / object of arrays (cache usage)
 * entity component system
 * lifetime management
 * safe handles to entities (shared_ptr)
