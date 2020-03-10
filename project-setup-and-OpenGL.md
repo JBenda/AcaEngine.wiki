@@ -36,17 +36,23 @@
     * vertexbuffer
 1. first triangle
     * Effects: shaders, blendstate?, drawing
-    * phong shading
 1. Obj loading
     * load cube and render
-1. Textures (or in lecture 3)
-    * load and bind 
-    * texture coordinates
 1. Reference slide
-    * OpenGl tutorial
+    * OpenGl intro tutorial
     * OpenGl documentation
     * GLEW docu
 #### task 1
 * create simple Mesh class with transform
   * interface and obj loader is given
+#### lecture 3
+1. Camera
+1. phong shading
+    * transforming normals
+1. Textures
+    * load and bind
+    * texture coordinates
+#### task 1
+* add shading, textures
+* create Camera class
 
