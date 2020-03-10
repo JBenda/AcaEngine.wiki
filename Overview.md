@@ -45,9 +45,6 @@ AcaEngine notes
 * OpenGL Shader (uniform, input layout)
 * Vertex/Index-Buffer
 * phong shading
-#### task
-* create simple Mesh class with transform
-  * interface and obj loader is given 
 
 ### input
 *1 week*
@@ -76,14 +73,13 @@ AcaEngine notes
 * integrate Mesh into component
 * spawn/destroy multiple etities in scene
 
-### physics
+### Physics
 *1 weeks*
 #### lecture
 * movement, rotation (quaternions), angular velocity
-* brute force collision detection (convex hull(Axis aligned bounding box))
-* ~~inertia tensors, resolve collisions~~
+* brute force collision detection (Axis aligned bounding box)
 #### task
-* implement (angular) velocity, collision resolution
+* implement (angular) velocity, simple collision detection
 
 ### shading
 *1 week*
@@ -91,31 +87,34 @@ AcaEngine notes
 * ~~water~~
 ### scene management
 *2 week*
-* raycasts
-  * already implemented?
 * octrees
   * implementation with insert/delete is given
   * use Functor to access member
+* raycasts
 * culling
 * accelerate collision detection
 ### post processing ?
 * ambient occlusion
 * glowing
 ### ~~dynamic objects~~
-* ~~NPC/AI/behavior trees~~
-* ~~Path finding~~
 ### outlook / possible custom tasks
+* NPC/AI/behavior trees
+* Path finding
 * raytracing 
 * batching
 * release :name_badge: 
-* procedural generation
+* procedural content generation
 * Level of detail
 * preprocessing of assets
+  * generation of convex hull, packing
 * fluid & gas simulation
-    * ai support
+   * ai support
 * volume particle system
+   * lightning
 * solid body (breakable)
-    
+* collision via convex hulls
+  * detection
+  * resolve (inertia tensor)
     
 
 
