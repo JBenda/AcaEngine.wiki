@@ -19,15 +19,19 @@
  * composition vs inheritance
  * memory layout and caches
  * possible approaches and trade offs
+#### task 2
+* build (efficient) ETS
+  * API is given
+  * does not need to work yet
 
 #### lecture 3
 1. Entity Component System Implementation
  * erase–remove idiom
  * slot maps
  * variadic templates
-#### task 2
-* build (efficient) ETS
-  * API is given
+
+#### task 2.5
+* complete ECS implementation
 * integrate Mesh as MeshComponent
 
 #### lecture 4
