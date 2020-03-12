@@ -20,7 +20,7 @@
  * memory layout and caches
  * possible approaches and trade offs
 #### task 2
-* build (efficient) ETS
+* build (efficient) ECS
   * API is given
   * does not need to work yet
 
