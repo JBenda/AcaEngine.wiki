@@ -52,7 +52,7 @@
 1. Textures
     * load and bind
     * texture coordinates
-#### task 1
+#### task 2
 * add shading, textures
 * create Camera class
 
