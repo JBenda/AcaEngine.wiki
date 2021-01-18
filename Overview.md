@@ -93,10 +93,15 @@ AcaEngine notes
 * culling
 * accelerate collision detection
 ### post processing ?
-* ambient occlusion
 * glowing
+* ambient occlusion
 ### ~~dynamic objects~~
 ### outlook / possible custom tasks
+* shadow mapping
+* water
+* screen space reflections
+* ambient occlusion
+* deferred shading
 * NPC/AI/behavior trees
 * Path finding
 * raytracing 
@@ -110,6 +115,7 @@ AcaEngine notes
    * ai support
 * volume particle system
    * lightning
+* volumetric clouds
 * solid body (breakable)
 * collision via convex hulls
   * detection
