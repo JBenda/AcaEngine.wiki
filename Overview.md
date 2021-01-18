@@ -97,6 +97,8 @@ AcaEngine notes
 * ambient occlusion
 ### ~~dynamic objects~~
 ### outlook / possible custom tasks
+* normal maps
+* parallax mapping
 * shadow mapping
 * water
 * screen space reflections
